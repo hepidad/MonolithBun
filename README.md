@@ -2,7 +2,7 @@
 
 A modern monolithic web application built with the **Bun** ecosystem. This project demonstrates how to build a Server-Side Rendered (SSR) CRUD application using Bun, Elysia, Nunjucks, and SQLite, replicating the architecture of [c003-monolith](https://github.com/hepidad/c003-monolith).
 
-## 🚀 Tech Stack
+## Tech Stack
 
 *   **Runtime**: [Bun](https://bun.sh) - A fast all-in-one JavaScript runtime.
 *   **Framework**: [ElysiaJS](https://elysiajs.com) - A high-performance web framework for Bun.
@@ -10,7 +10,7 @@ A modern monolithic web application built with the **Bun** ecosystem. This proje
 *   **Templating**: [Nunjucks](https://mozilla.github.io/nunjucks/) - A powerful templating engine for JavaScript (similar to Jinja2 in Python).
 *   **Styling**: Bootstrap (via static assets).
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 MonolithBun/
@@ -45,7 +45,7 @@ MonolithBun/
     bun install
     ```
 
-## ▶️ Running the App
+## Running the App
 
 Start the development server:
 
@@ -63,6 +63,6 @@ This project is designed for students to understand:
 3.  **CRUD Operations**: Implementing Create, Read, Update, and Delete features.
 4.  **Templating**: Passing data from the backend to the frontend using a template engine.
 
-## 📝 License
+## License
 
 MIT
